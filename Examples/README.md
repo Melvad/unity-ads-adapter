@@ -1,7 +1,7 @@
 # C# rewarded integration example
 
 Add [RewardedController.cs](RewardedController.cs) to your game's scripts after
-installing the binary Unity adapter 1.1.0. It owns one rewarded placement and
+installing the binary Unity adapter 1.0.2. It owns one rewarded placement and
 releases native resources when closed, replaced or disposed.
 
 Initialize `MelvadAds` once with your account's `MelvadConfiguration` and actual
