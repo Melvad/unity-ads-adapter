@@ -1,7 +1,7 @@
 # Melvad Ads for Unity
 
 Binary Unity adapter for Melvad advertising on Android and iOS through one C# API.
-The current **1.0.3** release supports rewarded video, fullscreen video, the fullscreen
+The current **1.0.4** release supports rewarded video, fullscreen video, the fullscreen
 interstitial banner and banners over the game, expandable ones included, and includes
 native Android SDK 1.0.8 and iOS SDK 1.0.7.
 
@@ -23,7 +23,7 @@ implementations.
 
 ## Downloads
 
-Download the [.tgz or .unitypackage release](https://github.com/Melvad/unity-ads-adapter/releases/tag/v1.0.3).
+Download the [.tgz or .unitypackage release](https://github.com/Melvad/unity-ads-adapter/releases/tag/v1.0.4).
 Use Unity Package Manager for the tarball, or Assets → Import Package for the unitypackage.
 Install one package format per project.
 
@@ -33,7 +33,7 @@ Install one package format per project.
 - [Package installation and C# usage](Packages/com.melvad.ads/README.md)
 
 Tested profile: Unity 6000.6.9f1, IL2CPP ARM64, Android API 29+, iOS 16+.
-Native dependency setup is automatic. Version 1.0.3 supports rewarded video, fullscreen video,
+Native dependency setup is automatic. Version 1.0.4 supports rewarded video, fullscreen video,
 the fullscreen interstitial banner and banners over the game, expandable ones included.
 
 ## License
