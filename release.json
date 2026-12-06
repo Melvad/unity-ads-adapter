@@ -1,20 +1,20 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "distribution": "binary",
-  "sourceRevision": "46285549e97bb754f386f95ed9f8c77fabf9b5ef",
+  "sourceRevision": "bea9cb537b0680569c10c5693497124758d65b85",
   "unity": "6000.6.9f1",
   "nativeSDKs": {
-    "android": "1.0.7",
-    "ios": "1.0.6"
+    "android": "1.0.8",
+    "ios": "1.0.7"
   },
   "assets": {
-    "com.melvad.ads-1.0.2.tgz": {
-      "sha256": "17321a49fe0d211c7083e7a7a5e0b4e259b4c3e6cc44ebd027b6b030ccf97e71",
-      "size": 7354464
+    "com.melvad.ads-1.0.3.tgz": {
+      "sha256": "3a805da4202f102c88325a9c39dc7d5ca6eaf51732aeade7e8bb89e00a219e99",
+      "size": 7360453
     },
-    "MelvadAds-1.0.2.unitypackage": {
-      "sha256": "75cd023b4f4a5350ee1b641e97c9e4ba26d138bb15100c8d10c31843b6fed8ef",
-      "size": 7364902
+    "MelvadAds-1.0.3.unitypackage": {
+      "sha256": "50f4c5adefd377ddb1725b389b10c767b9b1c20a92ce02b610896c40533b8764",
+      "size": 7371935
     }
   },
   "files": [
@@ -26,7 +26,7 @@
     {
       "path": "Examples/README.md",
       "size": 1250,
-      "sha256": "cd5fe340d272a05ebedf8f2756d87ef29e4d270432547fcf2311814602482059"
+      "sha256": "3fce0fb10dfe6f2121be9a3627c718ea4b676f967a7a7a69925380a7e2370295"
     },
     {
       "path": "Examples/RewardedController.cs",
@@ -51,7 +51,7 @@
     {
       "path": "Packages/com.melvad.ads/Editor/Android/Melvad.Ads.Editor.dll",
       "size": 12288,
-      "sha256": "2bd9d78721675ae3b6419fd335cd9f8e6fc849ca225b9d7defdb2ff3851b31a9"
+      "sha256": "aa4554d1f75aac00152cddeea4f2c759cb8ed8d481c4f979904189d32d7de461"
     },
     {
       "path": "Packages/com.melvad.ads/Editor/Android/Melvad.Ads.Editor.dll.meta",
@@ -66,7 +66,7 @@
     {
       "path": "Packages/com.melvad.ads/Editor/iOS/Melvad.Ads.Editor.dll",
       "size": 11776,
-      "sha256": "a1dbbc697a9a8eeb9d73f125ff85824195616fba49de5f167f5b84a83202f995"
+      "sha256": "7247278a0bbb7491a4d64919c6e35c9ed527fd039ec147aea8cf3d38272fc3c9"
     },
     {
       "path": "Packages/com.melvad.ads/Editor/iOS/Melvad.Ads.Editor.dll.meta",
@@ -111,7 +111,7 @@
     {
       "path": "Packages/com.melvad.ads/Licenses/Android/Licenses/NOTICE",
       "size": 907,
-      "sha256": "5a5d304c005cd3184615dfd58e8df2f74c7b45fe6cea376c075a9782abcc8d4c"
+      "sha256": "6520d185798a99c0f26c26ff32d83e0228a41832d095fed27820a746ec21f349"
     },
     {
       "path": "Packages/com.melvad.ads/Licenses/Android/Licenses/NOTICE.meta",
@@ -275,8 +275,8 @@
     },
     {
       "path": "Packages/com.melvad.ads/Native/Android.zip",
-      "size": 800406,
-      "sha256": "b545ea3cda42d1e5aecfe17ed819abefc909efbe9e49a779fde2d3a484140927"
+      "size": 800493,
+      "sha256": "c79e9c924b83b502b59cad69317e6babdbedbb49a9eb2f9822fc41fb4acbc037"
     },
     {
       "path": "Packages/com.melvad.ads/Native/Android.zip.meta",
@@ -285,8 +285,8 @@
     },
     {
       "path": "Packages/com.melvad.ads/Native/iOS.zip",
-      "size": 6570004,
-      "sha256": "f3fff23e498dd0e4ab32ccb1a34e871eaabbf281090861ed9994dbc8fd51dafd"
+      "size": 6575532,
+      "sha256": "9b22aa184815af3eb72f43c5a144063daeef1a9fcaaff9b4dc0ac62597659e5e"
     },
     {
       "path": "Packages/com.melvad.ads/Native/iOS.zip.meta",
@@ -305,8 +305,8 @@
     },
     {
       "path": "Packages/com.melvad.ads/Plugins/Android/MelvadUnityBridge.aar",
-      "size": 15597,
-      "sha256": "b05b708d7ce3c87c17e7d7fa0192273ec4f7f351a592ce16aa16f56f032def26"
+      "size": 15799,
+      "sha256": "a1ec6895439c85d5b93ac616979da7c10d39a7cc67e40c97c0f3da85a1f44505"
     },
     {
       "path": "Packages/com.melvad.ads/Plugins/Android/MelvadUnityBridge.aar.meta",
@@ -315,8 +315,8 @@
     },
     {
       "path": "Packages/com.melvad.ads/README.md",
-      "size": 5116,
-      "sha256": "3bfd99bd476c63be1b92e4ed09e2e1ccafb2936a06f9dec3d8e3dec1fef6d14d"
+      "size": 6108,
+      "sha256": "623e74f2fd5bc61863d8890c002e675ebf97aab23f1d937bd50228001f817b8f"
     },
     {
       "path": "Packages/com.melvad.ads/README.md.meta",
@@ -335,8 +335,8 @@
     },
     {
       "path": "Packages/com.melvad.ads/Runtime/Android/Melvad.Ads.dll",
-      "size": 31744,
-      "sha256": "9e0111fac1e0410f2e8b84b674b7afa42687c9d0e3daceedc08f9e88d98bb0de"
+      "size": 32768,
+      "sha256": "3e8c3782ddb5ede1bfdf2f7af8f1a193f204cdfafa25da8613ed96fd1ae91de3"
     },
     {
       "path": "Packages/com.melvad.ads/Runtime/Android/Melvad.Ads.dll.meta",
@@ -350,8 +350,8 @@
     },
     {
       "path": "Packages/com.melvad.ads/Runtime/Unity/Melvad.Ads.dll",
-      "size": 32768,
-      "sha256": "3db697c8382c0066b671408aaf03f955c8b33a3b4c6e9b4790873b45b7ec0c84"
+      "size": 33280,
+      "sha256": "20e264812b338e7d86ad383d6d8337e398f18b505cb54bac1b1fc7d75daec0f7"
     },
     {
       "path": "Packages/com.melvad.ads/Runtime/Unity/Melvad.Ads.dll.meta",
@@ -365,8 +365,8 @@
     },
     {
       "path": "Packages/com.melvad.ads/Runtime/iOS/Melvad.Ads.dll",
-      "size": 32768,
-      "sha256": "18d7ca625ef46e77ad4eaec86705827c370bd7db2dd45c94957fbf4a91eafc15"
+      "size": 33280,
+      "sha256": "68aa3ae351e38ae4adf72ab561baba384d5ee05a5939ce41f1f75450ee058ed8"
     },
     {
       "path": "Packages/com.melvad.ads/Runtime/iOS/Melvad.Ads.dll.meta",
@@ -386,7 +386,7 @@
     {
       "path": "Packages/com.melvad.ads/melvad-binary.json",
       "size": 186,
-      "sha256": "3c671534d52eb2443f2d45ea76007e3dffa5fd20bc9e60836157e1ec82de83e7"
+      "sha256": "6e1ba9108e6a117b2ae10bcb196c824bdaf8aaa3dd4ce4922565c2fdc444ebb4"
     },
     {
       "path": "Packages/com.melvad.ads/melvad-binary.json.meta",
@@ -396,7 +396,7 @@
     {
       "path": "Packages/com.melvad.ads/package.json",
       "size": 573,
-      "sha256": "a32d75d12ed7ca6ec60ffeaf79eeeddbbe19c59f6f1ff0691cfe6f0fb790bc57"
+      "sha256": "4e3697e1566f0e3e07a3ff98580b23df13fbc342fece26b40330c9608029c852"
     },
     {
       "path": "Packages/com.melvad.ads/package.json.meta",
@@ -405,8 +405,8 @@
     },
     {
       "path": "README.md",
-      "size": 1724,
-      "sha256": "2160ecfed8eb4041d11686834b75ddbe7c3afb22afd7195b34ebb9cb7263775b"
+      "size": 1776,
+      "sha256": "9ea57c017408287c385d637777e64d69a8da68e9e71eeddb0f0ac1a57d70d155"
     }
   ]
 }

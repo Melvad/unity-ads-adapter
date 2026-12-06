@@ -1,8 +1,8 @@
 # Melvad Ads for Unity
 
-Binary Unity adapter for Melvad's Android and iOS advertising SDKs. Version 1.0.2
+Binary Unity adapter for Melvad's Android and iOS advertising SDKs. Version 1.0.3
 supports rewarded video, fullscreen video, the fullscreen interstitial banner and banners
-over the game through one C# API. Native Android SDK 1.0.7 and iOS SDK 1.0.6 are included.
+over the game, expandable ones included, through one C# API. Native Android SDK 1.0.8 and iOS SDK 1.0.7 are included.
 
 ## Install
 
@@ -12,7 +12,7 @@ Download a package from [Releases](https://github.com/Melvad/unity-ads-adapter/r
 - `.unitypackage`: Unity → Assets → Import Package → Custom Package.
 
 Use one installation method per project. The UPM package is also available through
-`https://github.com/Melvad/unity-ads-adapter.git?path=Packages/com.melvad.ads#v1.0.2`.
+`https://github.com/Melvad/unity-ads-adapter.git?path=Packages/com.melvad.ads#v1.0.3`.
 
 Tested profile: Unity **6000.6.9f1**, IL2CPP ARM64, Android API 29+ and iOS 16+.
 Install the build support module for your target platform; iOS builds require macOS
@@ -98,7 +98,23 @@ adhesion.Load(new AdPlacement(inventoryId, adhesionPlacementId));
 
 The placement must be configured for the same template: a fixed banner placement for
 `CreateBannerAd`, an adhesion placement for `CreateAdhesionAd`. A response for the other
-template fails with `LoadFailed`. Dispose banners with their scene, or pass
+template fails with `LoadFailed`.
+
+A placement may let its creative expand to the full window when the viewer taps it. For a
+fixed banner say so when you create it: `CreateBannerAd(size, position, expandable: true)`;
+the flag and the placement must agree. `Expanded` tells the game to stop taking input.
+Leaving the expanded state follows the IAB MRAID standard: the close button, a creative
+that closes itself and, on Android, the system Back button return the same banner to its
+place and raise `Collapsed`. The ad is not removed. `Closed` comes only from the adhesion
+banner's own close button, or from a creative that closes itself while not expanded or
+unloads itself. `Hide` collapses an expanded banner first.
+
+On Android the expanded creative has its own window, and Unity pauses the game meanwhile,
+as it does under any system window: game code does not run, and `Expanded` and `Collapsed`
+arrive together once the viewer is back. So a game cannot call `Hide` on an expanded
+banner there.
+
+Dispose banners with their scene, or pass
 `keepAcrossScenes: true` and dispose them yourself.
 
 ## Documentation and license
