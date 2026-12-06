@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "distribution": "binary",
-  "sourceRevision": "2d47b3af4f0337aacb151157c69ad42d7966c06b",
+  "sourceRevision": "f70af48451d769ce7e7b81bb04a740de4cb28763",
   "nativeVersions": {
     "android": "1.0.8",
-    "ios": "1.0.7"
+    "ios": "1.0.8"
   }
 }
